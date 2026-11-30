@@ -1,52 +1,89 @@
-# 🚀 Legodi & Son – ICT Solutions for Education, Public Sector & Township Businesses
+# 🚀 Legodi & Son | KasiOps
 
-[![GitHub followers](https://img.shields.io/github/followers/Legodi?style=social)](https://github.com/Legodi)
+[![GitHub followers](https://img.shields.io/github/followers/yourusername?style=social)](https://github.com/yourusername)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/yourprofile)
-[![Website](https://img.shields.io/badge/Website-GitHub_Pages-brightgreen)](https://legodi.github.io/legodi-son-portfolio/)
+[![Website](https://img.shields.io/badge/Website-GitHub_Pages-brightgreen)](https://yourusername.github.io/legodi-son-portfolio/)
 
 ---
 
-## 👋 About Us
+## 🏢 Who We Are
 
-Legodi & Son is a registered ICT company (B‑BBEE Level 1, CSD, POPIA) specialising in digital solutions for **educational institutions**, **traditional councils**, and **township businesses**.
+**Legodi & Son** is a registered ICT company (2019) with:
+- **B-BBEE Level 1** (51% Black-owned)
+- **Registered Information Officer (POPIA)** – the founder is the designated Information Officer
+- **Commissioner of Oaths** on staff
+- **Physical shop presence** in South Africa
+- **10+ years** of ICT experience
 
-Our founder has **10+ years** of experience across software development, WMS consulting, hardware supply, digital marketing, and legal compliance.
-
----
-
-## 🏆 Our Projects (Anonymised)
-
-### 🏫 Education: Government School Digital Transformation
-Complete digital transformation for a government school in Cape Town serving **1,400+ learners** – 5 integrated portals (public, teacher, parent, learner, admin), full POPIA/PAIA/WCED compliance.
-
-### 🏛️ Public Sector: Traditional Council Website
-Custom ASP.NET website – admin dashboard, document library, event calendar. **40% less admin work, 99.9% uptime, 11M organic reach.**
-
-### 🏬 10 Industry Solutions for Township Businesses
-Custom software for spaza shops, hair salons, fast food, car washes, fashion, rentals, logistics, auto repair, events, tutoring.
-
-### 📦 WMS Consulting
-KNAPP WMS, SAP EWM – **100+ staff trained, 35% error reduction, 99.8% inventory accuracy.**
-
-### 🖥️ Hardware Supply & Repairs
-Registered ICT hardware supplier – computers, laptops, peripherals. On‑site/remote repairs.
-
-### 📱 Digital Marketing
-**35,604 followers, 11M organic reach** – social media management, SEO, content strategy.
-
-### ⚖️ Legal & Compliance
-Commissioner of Oaths, POPIA certified.
+We build digital solutions for **township businesses**, **traditional councils**, and **educational institutions**.
 
 ---
 
-## 📂 Repository Structure
+## 🎯 Our Flagship Product: KasiOps
+
+**KasiOps** is the first **two-sided operating system** for the township economy.
+
+| **Component** | **Function** |
+|---------------|--------------|
+| 📱 **Customer Mobile App** | Discover, order, book, track, review, pay |
+| 🖥️ **Business Web App** | Inventory, bookings, staff, payments, legal, analytics |
+| 🔄 **Real-Time Sync** | Every action flows between the two apps instantly |
+
+**Status:** ✅ Web App 100% Complete | ✅ Mobile App 100% Complete | ✅ Launch-Ready (November 2026)
+
+### The 10 Modules
+
+| Module | Industry | Killer Feature |
+|--------|----------|----------------|
+| **RentalSpace** | Backyard rentals | Legal lease generation |
+| **KotaEats** | Fast food | Kitchen Display System |
+| **HomeServe** | Car wash, laundry, mattress, cleaning, gardening | 5 verticals, category-aware slots |
+| **GarageFix** | Auto repair | Digital inspection reports with photos |
+| **SalonBook** | Hair salons | Stylist selection + portfolio |
+| **StitchStyle** | Fashion & bespoke tailoring | Bespoke suite (6 features) |
+| **EventConnect** | Events & DJs | Song requests + instant quotes |
+| **TutorLink** | Tutoring | Progress reports + virtual classroom |
+| **TownshipLogix** | Logistics | Proof of delivery with photo |
+| **SpazaPro** | Spaza shops | Bulk orders (group buying) |
 
 ---
 
-## 🚀 Live Demo
+## 🛡️ The Legal Moat
 
-Visit the live GitHub Pages site:  
-👉 **[https://legodi.github.io/legodi-son-portfolio/](https://legodi.github.io/legodi-son-portfolio/)**
+No competitor has this combination:
+- 📜 **Registered Information Officer** (POPIA) – the founder is personally accountable for data protection
+- 📜 **Commissioner of Oaths** – in-house legal document certification
+- 📜 **B-BBEE Level 1** – maximum procurement recognition
+- 📜 **Physical shop presence** – trust, training, support
+
+---
+
+## 🏆 Key Achievements
+
+- ✅ Built **KasiOps** – two-sided operating system, 10 modules, 100% complete
+- ✅ Trained **100+ warehouse staff** on KNAPP WMS – 35% error reduction, 99.8% inventory accuracy
+- ✅ Grew Facebook page to **35,604 followers** and **11 million organic reach**
+- ✅ Delivered **school management portal** for 1,400+ learners (POPIA/PAIA/WCED compliant)
+- ✅ Built **traditional council website** – 40% less admin, 11M reach
+
+---
+
+## 🛠️ Tech Stack
+
+| **Layer** | **Technologies** |
+|-----------|------------------|
+| **Backend** | ASP.NET Core, C#, Entity Framework Core, SQL Server |
+| **Frontend** | Razor Pages, Bootstrap 5, JavaScript, HTML5/CSS3 |
+| **Mobile** | .NET MAUI (Android) |
+| **Real-Time** | SignalR |
+| **Hosting** | IIS, Azure (optional) |
+| **Tools** | Visual Studio 2022, Git, SSMS |
+
+---
+
+## 🚀 Live Portfolio
+
+👉 **[https://yourusername.github.io/legodi-son-portfolio/](https://yourusername.github.io/legodi-son-portfolio/)**
 
 ---
 
@@ -54,8 +91,15 @@ Visit the live GitHub Pages site:
 
 - **Email:** [your-email@example.com](mailto:your-email@example.com)
 - **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- **GitHub:** [github.com/Legodi](https://github.com/Legodi)
+- **GitHub:** [github.com/yourusername](https://github.com/yourusername)
+- **Shop Address:** [Your physical shop address]
 
 ---
 
-© 2026 Legodi & Son – Building digital trust, one solution at a time.
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+© 2026 Legodi & Son | KasiOps – *The Two-Sided Operating System for the Township Economy*

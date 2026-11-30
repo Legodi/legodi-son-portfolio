@@ -1,8 +1,7 @@
 # 🚀 Legodi & Son | KasiOps
 
-[![GitHub followers](https://img.shields.io/github/followers/yourusername?style=social)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/yourprofile)
-[![Website](https://img.shields.io/badge/Website-GitHub_Pages-brightgreen)](https://yourusername.github.io/legodi-son-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/thabo-manass-legodi)
+[![Website](https://img.shields.io/badge/Website-GitHub_Pages-brightgreen)](https://legodi.github.io/legodi-son-portfolio/)
 
 ---
 
@@ -62,9 +61,9 @@ No competitor has this combination:
 
 - ✅ Built **KasiOps** – two-sided operating system, 10 modules, 100% complete
 - ✅ Trained **100+ warehouse staff** on KNAPP WMS – 35% error reduction, 99.8% inventory accuracy
-- ✅ Grew Facebook page to **35,604 followers** and **11 million organic reach**
-- ✅ Delivered **school management portal** for 1,400+ learners (POPIA/PAIA/WCED compliant)
-- ✅ Built **traditional council website** – 40% less admin, 11M reach
+- ✅ Grew Moletsi Traditional Council Facebook page to **53,000+ followers** and **15.2 Million annual views**
+- ✅ Delivered **school management portal** for 1,400+ learners (POPIA/PAIA/GDE compliant)
+- ✅ Built **traditional council website** – 40% less admin
 
 ---
 
@@ -83,16 +82,15 @@ No competitor has this combination:
 
 ## 🚀 Live Portfolio
 
-👉 **[https://yourusername.github.io/legodi-son-portfolio/](https://yourusername.github.io/legodi-son-portfolio/)**
+👉 **[https://legodi.github.io/legodi-son-portfolio/](https://legodi.github.io/legodi-son-portfolio/)**
 
 ---
 
 ## 📞 Contact
 
-- **Email:** [your-email@example.com](mailto:your-email@example.com)
-- **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- **GitHub:** [github.com/yourusername](https://github.com/yourusername)
-- **Shop Address:** [Your physical shop address]
+- **Email:** [thabo.mlegodi@gmail.com](mailto:thabo.mlegodi@gmail.com)
+- **LinkedIn:** [linkedin.com/in/thabo-manass-legodi](https://linkedin.com/in/thabo-manass-legodi)
+- **Shop Address:** Mogale City / Krugersdorp, Gauteng
 
 ---
 
